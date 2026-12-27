@@ -1,0 +1,91 @@
+{
+  "upstream": "https://github.com/lucide-icons/lucide",
+  "modifications": "Stroke colors and optional rounded backgrounds. Original Lucide geometry retained.",
+  "files": [
+    {
+      "file": "server-cog.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/server-cog.svg",
+      "sha": "5fbeb678b2d1367c48bf4aec812d41b62699fb02"
+    },
+    {
+      "file": "panels-top-left.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/panels-top-left.svg",
+      "sha": "574e4dea55337481f976f0a12148ca56979d9cc6"
+    },
+    {
+      "file": "files.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/files.svg",
+      "sha": "46ddbebec5cf0aa3eb24f454ecf0a3d302f6d8c2"
+    },
+    {
+      "file": "graduation-cap.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/graduation-cap.svg",
+      "sha": "1c0009b6661eea7e9593fa76ec266bfadd922e66"
+    },
+    {
+      "file": "gamepad-2.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/gamepad-2.svg",
+      "sha": "3599d67db8acac5e66dbb599fdee0419dcdbcff6"
+    },
+    {
+      "file": "chart-column.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/chart-column.svg",
+      "sha": "ef98cf9b608890ebf96f8220e5e1814bbf89e1c7"
+    },
+    {
+      "file": "book-open.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/book-open.svg",
+      "sha": "7291abe4b04d0966f2736c8048158d5a1a806a6b"
+    },
+    {
+      "file": "badge-check.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/badge-check.svg",
+      "sha": "5098475de7679abaea2c22f8ef689932c8b50406"
+    },
+    {
+      "file": "external-link.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/external-link.svg",
+      "sha": "a73a9ba286ebaac4c7fc65bf9303a2fb9624ae76"
+    },
+    {
+      "file": "code-xml.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/code-xml.svg",
+      "sha": "74f2299eb3e31a2ea1ce971ae8b4c64bf00ede88"
+    },
+    {
+      "file": "languages.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/languages.svg",
+      "sha": "c3c1486ee10dc0ec0c9a94f88171e62ca8dea9c8"
+    },
+    {
+      "file": "folder-git-2.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/folder-git-2.svg",
+      "sha": "590f06ec6c0fa36722943d4b85d2adf9d15600cf"
+    },
+    {
+      "file": "monitor-check.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/monitor-check.svg",
+      "sha": "ecbaf7b05465224e7eb1a1f89b010650b7ff3c13"
+    },
+    {
+      "file": "app-window.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/app-window.svg",
+      "sha": "d34918ddeb8502b1323bdcca79e07802e6635462"
+    },
+    {
+      "file": "file-spreadsheet.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/file-spreadsheet.svg",
+      "sha": "8b0b91d4b4c6fb820c436effa22eada8de59ce09"
+    },
+    {
+      "file": "arrow-up-right.svg",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/icons/arrow-up-right.svg",
+      "sha": "93bdeea23865b4b238dd3038414160949a10f925"
+    },
+    {
+      "file": "LICENSE",
+      "source": "https://github.com/lucide-icons/lucide/blob/main/LICENSE",
+      "sha": "718bb3f0e44153809972abed31839375804bf652"
+    }
+  ]
+}
