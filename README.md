@@ -1,4 +1,4 @@
-<img src="images/shin-sakura-cats-animated.svg" width="100%" alt="Shin Software Engineer — 桜の花びらが舞うプロフィールバナー">
+<img src="images/shin-mint.svg" width="100%" alt="Shin — Software Engineer｜毎日の仕事を、コードでラクに">
 
 # はじめまして、大内です <img src="images/icons/hand.svg" width="28" height="28" alt="">
 

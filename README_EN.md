@@ -1,4 +1,4 @@
-<img src="images/shin-sakura-cats-animated.svg" width="100%" alt="Shin, Software Engineer — banner with falling cherry blossom petals">
+<img src="images/shin-mint-en.svg" width="100%" alt="Shin — Software Engineer | I make work easier with code">
 
 <p align="center">
   <img src="images/profile.png" width="150" alt="Shinsuke Oouchi" />
